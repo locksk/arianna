@@ -201,6 +201,38 @@
   arianna-diflorio: true
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.1007/s10519-025-10246-w
+  title: 'From Genomes to Conversations: Outreach and Engagement in Psychiatric Genetics'
+  authors:
+  - Helena L. Davies
+  - Niamh M. Ryan
+  - Kylie K. Reed
+  - Natasha Berthold
+  - Jared G. Maina
+  - Ruth McNulty
+  - Abigail R. ter Kuile
+  - Ofure A. Ubah
+  - Eva Trujillo-ChiVacuan
+  - Eva C. Schulte
+  - Jessica Mei Kay Yang
+  - Melanie M. de Wit
+  - Estela Maria Bruxel
+  - Joseph D. Deak
+  - Maria Koromina
+  - Thomas Sollie
+  - Alice Braun
+  - Cynthia M. Bulik
+  - Cathryn M. Lewis
+  - Danielle M. Dick
+  - Jerry Guintivano
+  - Howard J. Edenberg
+  publisher: Behavior Genetics
+  date: '2026-02-05'
+  link: https://doi.org/hbpjhm
+  orcid: 0000-0002-3685-4126
+  jess-yang: true
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1016/j.jad.2025.120503
   title: 'Letter to the editor: Having two children might not be best for women''s
     mental health'
@@ -407,7 +439,7 @@
   - Qingqin S. Li
   - Jolanta Lissowska
   - Carmel Loughland
-  - Jurjen J.Luykx
+  - Jurjen J. Luykx
   - Nicholas G. Martin
   - Carol A. Mathews
   - Fermin Mayoral
@@ -1299,38 +1331,6 @@
   jess-yang: true
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.1007/s10519-025-10246-w
-  title: 'From Genomes to Conversations: Outreach and Engagement in Psychiatric Genetics'
-  authors:
-  - Helena L. Davies
-  - Niamh M. Ryan
-  - Kylie K. Reed
-  - Natasha Berthold
-  - Jared G. Maina
-  - Ruth McNulty
-  - Abigail R. ter Kuile
-  - Ofure A. Ubah
-  - Eva Trujillo-ChiVacuan
-  - Eva C. Schulte
-  - Jessica Mei Kay Yang
-  - Melanie M. de Wit
-  - Estela Maria Bruxel
-  - Joseph D. Deak
-  - Maria Koromina
-  - Thomas Sollie
-  - Alice Braun
-  - Cynthia M. Bulik
-  - Cathryn M. Lewis
-  - Danielle M. Dick
-  - Jerry Guintivano
-  - Howard J. Edenberg
-  publisher: Behavior Genetics
-  date: '2026-02-05'
-  link: https://doi.org/hbpjhm
-  orcid: 0000-0002-3685-4126
-  jess-yang: true
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1038/s41588-021-00857-4
   title: Genome-wide association study of more than 40,000 bipolar disorder cases
     provides new insights into the underlying biology
